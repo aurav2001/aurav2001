@@ -20,7 +20,7 @@
 ### 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,express,mongodb,mysql,php,Java,wordpress,tailwind,git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,express,mongodb,mysql,php,java,wordpress,tailwind,git,github,vscode,postman" />
 </p>
 
 ---
